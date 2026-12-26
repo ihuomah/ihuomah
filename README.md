@@ -32,6 +32,18 @@ I explore how complex systems behave, how they fail and how they can be made mor
 
 ## Projects
 
+### HydroShield v1.1.0
+
+*Python · Modbus TCP/IP · Docker · OT/ICS Security · Cyber-Physical Systems*
+
+An interactive water facility digital twin demonstrating layered industrial cybersecurity defences, independent anomaly detection and safety containment.
+
+Validated with 146 automated tests, 54 assessed network isolation checks and a hardened container image with zero vulnerabilities reported by Docker Scout at release.
+
+[View Repository](https://github.com/ihuomah/hydroshield-v1.1.0)
+
+---
+
 ### Chain-of-Custody Violation Detection System (CoC-VDS)
 
 *Arduino UNO R4 WiFi · C++ · RFID · HMAC-SHA256 · Cyber-Physical Security*
